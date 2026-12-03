@@ -1,0 +1,23 @@
+$ curl -fsS --max-time 10 http://127.0.0.1:41555/author/Unknown | jq .
+{
+  "4": {
+    "author": "Unknown",
+    "title": "The Epic Of Gilgamesh",
+    "reviews": {}
+  },
+  "5": {
+    "author": "Unknown",
+    "title": "The Book Of Job",
+    "reviews": {}
+  },
+  "6": {
+    "author": "Unknown",
+    "title": "One Thousand and One Nights",
+    "reviews": {}
+  },
+  "7": {
+    "author": "Unknown",
+    "title": "Njál's Saga",
+    "reviews": {}
+  }
+}

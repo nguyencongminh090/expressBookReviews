@@ -1,0 +1,4 @@
+$ curl -fsS --max-time 10 -c reviewer.cookies -H Content-Type:\ application/json -d \{\"username\":\"reviewer\"\,\"password\":\"bookshop-demo-password\"\} http://127.0.0.1:41555/customer/login | jq .
+{
+  "message": "Login successful."
+}

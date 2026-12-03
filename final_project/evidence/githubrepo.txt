@@ -1,0 +1,7 @@
+$ curl -fsS --max-time 30 https://api.github.com/repos/nguyencongminh090/expressBookReviews | jq \{full_name\,\ fork\,\ parent:\ .parent.full_name\,\ default_branch\}
+{
+  "full_name": "nguyencongminh090/expressBookReviews",
+  "fork": true,
+  "parent": "ibm-developer-skills-network/expressBookReviews",
+  "default_branch": "main"
+}

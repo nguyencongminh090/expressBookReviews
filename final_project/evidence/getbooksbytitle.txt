@@ -1,0 +1,8 @@
+$ curl -fsS --max-time 10 http://127.0.0.1:41555/title/Pride%20and%20Prejudice | jq .
+{
+  "8": {
+    "author": "Jane Austen",
+    "title": "Pride and Prejudice",
+    "reviews": {}
+  }
+}

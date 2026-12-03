@@ -1,0 +1,8 @@
+$ curl -fsS --max-time 10 -b reviewer.cookies -X DELETE http://127.0.0.1:41555/customer/auth/review/1 | jq .
+{
+  "message": "Review deleted.",
+  "reviews": {}
+}
+
+$ curl -fsS --max-time 10 http://127.0.0.1:41555/review/1 | jq .
+{}

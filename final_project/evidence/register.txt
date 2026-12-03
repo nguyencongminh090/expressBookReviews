@@ -1,0 +1,4 @@
+$ curl -fsS --max-time 10 -H Content-Type:\ application/json -d \{\"username\":\"reviewer\"\,\"password\":\"bookshop-demo-password\"\} http://127.0.0.1:41555/register | jq .
+{
+  "message": "User successfully registered."
+}

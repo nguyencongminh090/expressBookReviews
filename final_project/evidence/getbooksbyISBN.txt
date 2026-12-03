@@ -1,0 +1,6 @@
+$ curl -fsS --max-time 10 http://127.0.0.1:41555/isbn/1 | jq .
+{
+  "author": "Chinua Achebe",
+  "title": "Things Fall Apart",
+  "reviews": {}
+}

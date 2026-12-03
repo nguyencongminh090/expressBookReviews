@@ -1,0 +1,2 @@
+$ curl -fsS --max-time 10 http://127.0.0.1:41555/review/1 | jq .
+{}
